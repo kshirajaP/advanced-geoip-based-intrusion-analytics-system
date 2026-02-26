@@ -1,6 +1,11 @@
 # Advanced GeoIP-Based Intrusion Analytics and Visualization
 
-A comprehensive system for detecting, tracking, and visualizing cyber attacks with geographic intelligence.
+A comprehensive cyber threat intelligence system that deploys active honeypots to capture real-world attack traffic and transforms it into actionable geographic intelligence through automated analysis and interactive visualization.
+
+## Overview
+
+This system deploys SSH and HTTP honeypots on a Kali Linux environment to collect unsolicited attack traffic. Captured events are enriched using GeoIP intelligence and visualized through a real-time dashboard and statistical reporting engine.
+The project bridges intrusion detection, geographic attribution, and visual analytics into a unified security research platform.
 
 ## Features
 
@@ -71,6 +76,12 @@ Internet → Honeypots → JSON Logs → GeoIP Lookup → Visualization
 - **Matplotlib** - Chart generation
 - **Leaflet.js** - Interactive maps
 - **Chart.js** - Real-time graphs
+
+## Disclaimer
+
+This project is developed strictly for educational and cybersecurity research purposes.
+All captured traffic consists of unsolicited internet activity.
+No active exploitation or offensive actions were performed.
 
 ## Author
 
